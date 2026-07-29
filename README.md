@@ -3,6 +3,8 @@
 A private-network management dashboard for Android TV devices using ADB,
 Tailscale, and controlled remote-view tooling.
 
+[Launch the interactive product demo](https://ayoubodf-dev.github.io/sc300-remote-manager-showcase/)
+
 ![SC300 Remote Manager dashboard](docs/images/demo.png)
 
 ## Highlights
